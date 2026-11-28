@@ -1,0 +1,6 @@
+{
+  "name": "usage-pane",
+  "version": "0.1.0",
+  "description": "A Usage pane beside the chat: plan limits with reset times, and how full this chat's context is",
+  "types": "./types/index.d.ts"
+}

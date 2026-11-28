@@ -1,0 +1,5 @@
+{
+  "name": "claude-usage-pane",
+  "owner": { "name": "xvxvn" },
+  "plugins": [{ "name": "usage-pane", "source": "./" }]
+}
